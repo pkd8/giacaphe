@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Giá cà phê tháng 3 · Tristan Phan</title>
+<title>Giá cà phê Robusta, Arabica · Tristan Phan</title>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
@@ -23,9 +23,14 @@ h3{margin:0;font-size:20px;font-weight:800;color:#1B3A7A}
 .cpa>div{top:-16px}
 .cpb{width:96px;height:18px;zoom:1.05}
 .cpb>div{top:-37px}
-.khung{border:1px solid #D5DCE6}
+.khung{border:1px solid #D5DCE6;height:420px}
+.hang{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.thang{display:flex;border:1px solid #D5DCE6;border-radius:8px;overflow:hidden}
+.thang button{background:#fff;border:none;padding:6px 12px;font-size:13px;font-weight:600;color:#1B3A7A;min-height:36px}
+.thang button[aria-pressed=true]{background:#1B3A7A;color:#fff}
+.chua{margin:0;font-size:13px;color:#B3412E;font-weight:600}
 button{font:inherit;cursor:pointer}
-.nut-an{align-self:flex-start;background:none;border:1px solid #D5DCE6;border-radius:8px;padding:6px 12px;font-size:13px;font-weight:600;color:#1B3A7A;min-height:36px}
+.nut-an{background:none;border:1px solid #D5DCE6;border-radius:8px;padding:6px 12px;font-size:13px;font-weight:600;color:#1B3A7A;min-height:36px}
 .dm{border-top:2px solid #1B3A7A;padding-top:12px;display:flex;flex-direction:column;gap:10px}
 .dm-dau{display:flex;justify-content:space-between;align-items:baseline}
 .ty{font-size:12px;color:#6B7280;font-weight:600}
@@ -33,7 +38,7 @@ button{font:inherit;cursor:pointer}
 .tongket span{font-size:14px;color:#4B5563;font-weight:600;margin-right:8px}
 .tongket b{font-size:24px;font-weight:800}
 .tongket .usd{font-size:13px;color:#6B7280;font-weight:600}
-.gia-ht{display:flex;gap:10px}
+.gia-ht{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px}
 .o{display:flex;flex-direction:column;gap:3px;font-size:12px;font-weight:600;color:#4B5563;flex:1 1 0;min-width:0}
 input,select{font:inherit;font-size:16px;font-weight:600;color:#1B2A4A;padding:8px 10px;border:1px solid #C9D2DE;border-radius:8px;background:#fff;width:100%;min-height:42px;min-width:0}
 .ds-dau{font-size:12px;font-weight:700;letter-spacing:1px;color:#6B7280;margin-top:4px}
@@ -55,51 +60,31 @@ input,select{font:inherit;font-size:16px;font-weight:600;color:#1B2A4A;padding:8
 </head>
 <body>
 <div class="w">
-<section class="khoi">
-<div class="dau"><h2>Robusta · Tháng 3/2027</h2><div class="phai"><div class="ohlc" aria-label="Mở, cao, thấp, giá hiện tại"><div class="cat"><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
-<script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
-{"autosize": false, "width": "100%", "height": 600, "symbol": "CMCMARKETS:ROBCOFFEEH2027", "interval": "D", "timezone": "Asia/Ho_Chi_Minh", "theme": "light", "style": "1", "locale": "vi_VN", "backgroundColor": "#FFFFFF", "gridColor": "rgba(230,230,230,0.7)", "hide_top_toolbar": true, "hide_side_toolbar": true, "hide_legend": false, "hide_volume": true, "allow_symbol_change": false, "save_image": false, "withdateranges": false, "calendar": false, "support_host": "https://www.tradingview.com"}
-</script></div></div></div><div class="gn" aria-label="Giá hiện tại, thay đổi so với đóng phiên"><div class="cp cpa"><div><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
-<script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-single-quote.js" async>
-{"symbol": "CMCMARKETS:ROBCOFFEEH2027", "width": 380, "isTransparent": true, "colorTheme": "light", "locale": "vi_VN"}
-</script></div></div></div><div class="cp cpb"><div><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
-<script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-single-quote.js" async>
-{"symbol": "CMCMARKETS:ROBCOFFEEH2027", "width": 380, "isTransparent": true, "colorTheme": "light", "locale": "vi_VN"}
-</script></div></div></div></div></div></div>
-<button class="nut-an" type="button" aria-expanded="true" data-khung="kh-rc">Ẩn biểu đồ</button>
-<div class="khung" id="kh-rc"><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
-<script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
-{"autosize": false, "width": "100%", "height": 420, "symbol": "CMCMARKETS:ROBCOFFEEH2027", "interval": "D", "timezone": "Asia/Ho_Chi_Minh", "theme": "light", "style": "1", "locale": "vi_VN", "backgroundColor": "#FFFFFF", "gridColor": "rgba(230,230,230,0.7)", "hide_top_toolbar": true, "hide_side_toolbar": true, "hide_legend": true, "hide_volume": true, "allow_symbol_change": false, "save_image": false, "withdateranges": false, "calendar": false, "support_host": "https://www.tradingview.com"}
-</script></div></div>
+<section class="khoi" data-mh="rc">
+<div class="dau"><h2><span>Robusta</span> · <span class="ky">Tháng 3/2027</span></h2><div class="phai"><div class="ohlc" aria-label="Mở, cao, thấp, giá hiện tại"><div class="cat"></div></div><div class="gn" aria-label="Giá hiện tại, thay đổi so với đóng phiên"><div class="cp cpa"><div></div></div><div class="cp cpb"><div></div></div></div></div></div>
+<div class="hang"><div class="thang" role="group" aria-label="Kỳ hạn"><button type="button" data-t="3" aria-pressed="true">Tháng 3</button><button type="button" data-t="5" aria-pressed="false">Tháng 5</button></div><button class="nut-an" type="button" aria-expanded="true" data-khung="kh-rc">Ẩn biểu đồ</button></div>
+<p class="chua" hidden>Nguồn CMC chưa có giá kỳ hạn này. Giá sẽ tự hiện khi CMC bắt đầu báo giá.</p>
+<div class="khung" id="kh-rc"></div>
 </section>
-<section class="khoi">
-<div class="dau"><h2>Arabica · Tháng 3/2027</h2><div class="phai"><div class="ohlc" aria-label="Mở, cao, thấp, giá hiện tại"><div class="cat"><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
-<script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
-{"autosize": false, "width": "100%", "height": 600, "symbol": "CMCMARKETS:USCOFFEEH2027", "interval": "D", "timezone": "Asia/Ho_Chi_Minh", "theme": "light", "style": "1", "locale": "vi_VN", "backgroundColor": "#FFFFFF", "gridColor": "rgba(230,230,230,0.7)", "hide_top_toolbar": true, "hide_side_toolbar": true, "hide_legend": false, "hide_volume": true, "allow_symbol_change": false, "save_image": false, "withdateranges": false, "calendar": false, "support_host": "https://www.tradingview.com"}
-</script></div></div></div><div class="gn" aria-label="Giá hiện tại, thay đổi so với đóng phiên"><div class="cp cpa"><div><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
-<script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-single-quote.js" async>
-{"symbol": "CMCMARKETS:USCOFFEEH2027", "width": 380, "isTransparent": true, "colorTheme": "light", "locale": "vi_VN"}
-</script></div></div></div><div class="cp cpb"><div><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
-<script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-single-quote.js" async>
-{"symbol": "CMCMARKETS:USCOFFEEH2027", "width": 380, "isTransparent": true, "colorTheme": "light", "locale": "vi_VN"}
-</script></div></div></div></div></div></div>
-<button class="nut-an" type="button" aria-expanded="true" data-khung="kh-kc">Ẩn biểu đồ</button>
-<div class="khung" id="kh-kc"><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
-<script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
-{"autosize": false, "width": "100%", "height": 420, "symbol": "CMCMARKETS:USCOFFEEH2027", "interval": "D", "timezone": "Asia/Ho_Chi_Minh", "theme": "light", "style": "1", "locale": "vi_VN", "backgroundColor": "#FFFFFF", "gridColor": "rgba(230,230,230,0.7)", "hide_top_toolbar": true, "hide_side_toolbar": true, "hide_legend": true, "hide_volume": true, "allow_symbol_change": false, "save_image": false, "withdateranges": false, "calendar": false, "support_host": "https://www.tradingview.com"}
-</script></div></div>
+<section class="khoi" data-mh="kc">
+<div class="dau"><h2><span>Arabica</span> · <span class="ky">Tháng 3/2027</span></h2><div class="phai"><div class="ohlc" aria-label="Mở, cao, thấp, giá hiện tại"><div class="cat"></div></div><div class="gn" aria-label="Giá hiện tại, thay đổi so với đóng phiên"><div class="cp cpa"><div></div></div><div class="cp cpb"><div></div></div></div></div></div>
+<div class="hang"><div class="thang" role="group" aria-label="Kỳ hạn"><button type="button" data-t="3" aria-pressed="true">Tháng 3</button><button type="button" data-t="5" aria-pressed="false">Tháng 5</button></div><button class="nut-an" type="button" aria-expanded="true" data-khung="kh-kc">Ẩn biểu đồ</button></div>
+<p class="chua" hidden>Nguồn CMC chưa có giá kỳ hạn này. Giá sẽ tự hiện khi CMC bắt đầu báo giá.</p>
+<div class="khung" id="kh-kc"></div>
 </section>
 <section class="dm" aria-labelledby="dm-td">
 <div class="dm-dau"><h3 id="dm-td">Danh mục theo dõi</h3><span class="ty">1 USD = 26.080 đ</span></div>
 <div class="tongket"><div><span>Lời/lỗ tạm tính</span><b id="tong-vnd">–</b></div><div class="usd" id="tong-usd"></div></div>
 <div class="gia-ht">
-<label class="o"><span>Giá hiện tại Robusta</span><input id="ht-rc" inputmode="decimal" placeholder="số C ở trên"></label>
-<label class="o"><span>Giá hiện tại Arabica</span><input id="ht-kc" inputmode="decimal" placeholder="số C ở trên"></label>
+<label class="o"><span>Giá hiện tại Robusta 3</span><input id="ht-rc" inputmode="decimal" placeholder="giá ở trên"></label>
+<label class="o"><span>Giá hiện tại Robusta 5</span><input id="ht-rc5" inputmode="decimal" placeholder="giá ở trên"></label>
+<label class="o"><span>Giá hiện tại Arabica 3</span><input id="ht-kc" inputmode="decimal" placeholder="giá ở trên"></label>
+<label class="o"><span>Giá hiện tại Arabica 5</span><input id="ht-kc5" inputmode="decimal" placeholder="giá ở trên"></label>
 </div>
 <div class="ds-dau">VỊ THẾ</div>
 <div id="ds"></div>
 <form id="them" class="nhap">
-<select id="n-mh" aria-label="Hợp đồng"><option value="rc">Robusta 3/2027</option><option value="kc">Arabica 3/2027</option></select>
+<select id="n-mh" aria-label="Hợp đồng"><option value="rc">Robusta 3/2027</option><option value="rc5">Robusta 5/2027</option><option value="kc">Arabica 3/2027</option><option value="kc5">Arabica 5/2027</option></select>
 <select id="n-chieu" aria-label="Chiều"><option value="mua">Mua</option><option value="ban">Bán</option></select>
 <input id="n-lot" inputmode="decimal" placeholder="Số lot" aria-label="Số lot" value="1">
 <input id="n-vao" inputmode="decimal" placeholder="Giá vào" aria-label="Giá vào">
@@ -110,16 +95,17 @@ input,select{font:inherit;font-size:16px;font-weight:600;color:#1B2A4A;padding:8
 <div class="chan">Giá tham khảo theo nguồn CMC (giá CFD) trên TradingView, có thể lệch vài giá so với giá thanh toán của sàn ICE. O = mở cửa · H = cao nhất · L = thấp nhất · C = giá hiện tại (trong ngày). Lời/lỗ tạm tính, chưa trừ phí; tỷ giá cố định 26.080 đ/USD; Robusta 1 giá = 10 USD/lot, Arabica 1 cent = 375 USD/lot. Thông tin tham khảo, không phải lời khuyên mua bán. Tristan Phan · 0877 223 039</div>
 </div>
 <script>
-const TY=26080,HD={rc:{ten:'Robusta 3/2027',hs:10,d:0},kc:{ten:'Arabica 3/2027',hs:375,d:2}};
+const TY=26080,HD={rc:{ten:'Robusta 3/2027',hs:10,d:0},rc5:{ten:'Robusta 5/2027',hs:10,d:0},kc:{ten:'Arabica 3/2027',hs:375,d:2},kc5:{ten:'Arabica 5/2027',hs:375,d:2}};
+const MK=['rc','rc5','kc','kc5'];
 const KEY='giacaphe-danhmuc-v2';
-let st={ht:{rc:'',kc:''},vt:[]};
-try{const x=JSON.parse(localStorage.getItem(KEY));if(x&&Array.isArray(x.vt))st=x;}catch(e){}
+let st={ht:{rc:'',rc5:'',kc:'',kc5:''},vt:[]};
+try{const x=JSON.parse(localStorage.getItem(KEY));if(x&&Array.isArray(x.vt)){st=x;st.ht=Object.assign({rc:'',rc5:'',kc:'',kc5:''},x.ht||{})}}catch(e){}
 const luu=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const so=(x,d=0)=>x.toLocaleString('vi-VN',{minimumFractionDigits:d,maximumFractionDigits:d});
 const num=v=>{if(v===''||v==null)return NaN;let t=String(v).trim().replace(/\s/g,'');if(t.includes(','))t=t.replace(/\./g,'').replace(',','.');else if(/^\d{1,3}(\.\d{3})+$/.test(t))t=t.replace(/\./g,'');return parseFloat(t)};
 const dau=x=>x<0?'−':'+';
 function ve(){
- ['rc','kc'].forEach(k=>{const el=document.getElementById('ht-'+k);if(document.activeElement!==el)el.value=st.ht[k]||''});
+ MK.forEach(k=>{const el=document.getElementById('ht-'+k);if(document.activeElement!==el)el.value=st.ht[k]||''});
  const box=document.getElementById('ds');box.innerHTML='';let tong=0,co=false;
  st.vt.forEach((p,i)=>{const h=HD[p.mh],n=num(p.lot),vao=num(p.vao),g=num(st.ht[p.mh]);
   const ok=isFinite(n)&&isFinite(vao)&&isFinite(g);const usd=ok?(g-vao)*(p.chieu==='mua'?1:-1)*h.hs*n:NaN;
@@ -134,7 +120,7 @@ function ve(){
  tv.textContent=co?dau(tong)+so(Math.abs(tong*TY))+' đ':'–';tv.className=co?(tong<0?'am':'duong'):'';
  tu.textContent=co?dau(tong)+so(Math.abs(tong))+' USD':'';
 }
-['rc','kc'].forEach(k=>document.getElementById('ht-'+k).addEventListener('input',e=>{st.ht[k]=e.target.value;luu();ve()}));
+MK.forEach(k=>document.getElementById('ht-'+k).addEventListener('input',e=>{st.ht[k]=e.target.value;luu();ve()}));
 document.getElementById('them').addEventListener('submit',e=>{e.preventDefault();const vao=document.getElementById('n-vao'),lot=document.getElementById('n-lot');
  if(!isFinite(num(vao.value))||!isFinite(num(lot.value))){vao.focus();return}
  st.vt.push({mh:document.getElementById('n-mh').value,chieu:document.getElementById('n-chieu').value,lot:lot.value,vao:vao.value});vao.value='';luu();ve()});
@@ -143,6 +129,24 @@ document.querySelectorAll('.nut-an').forEach(b=>{const k=document.getElementById
  let an=false;try{an=localStorage.getItem(key)==='1'}catch(e){} dat(an);
  b.addEventListener('click',()=>{an=!an;dat(an);try{localStorage.setItem(key,an?'1':'0')}catch(e){}})});
 ve();
+
+const SYM={rc:{3:'CMCMARKETS:ROBCOFFEEH2027',5:'CMCMARKETS:ROBCOFFEEK2027'},kc:{3:'CMCMARKETS:USCOFFEEH2027',5:'CMCMARKETS:USCOFFEEK2027'}};
+function nap(el,file,cfg){el.innerHTML='<div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>';const sc=document.createElement('script');sc.type='text/javascript';sc.async=true;sc.src='https://s3.tradingview.com/external-embedding/embed-widget-'+file+'.js';sc.text=JSON.stringify(cfg);el.firstChild.appendChild(sc)}
+const bd=(sym,h,lg)=>({autosize:false,width:'100%',height:h,symbol:sym,interval:'D',timezone:'Asia/Ho_Chi_Minh',theme:'light',style:'1',locale:'vi_VN',backgroundColor:'#FFFFFF',gridColor:'rgba(230,230,230,0.7)',hide_top_toolbar:true,hide_side_toolbar:true,hide_legend:!lg,hide_volume:true,allow_symbol_change:false,save_image:false,withdateranges:false,calendar:false,support_host:'https://www.tradingview.com'});
+const bg=sym=>({symbol:sym,width:380,isTransparent:true,colorTheme:'light',locale:'vi_VN'});
+document.querySelectorAll('.khoi').forEach(sec=>{const mh=sec.dataset.mh,key='thang-'+mh;
+ const chon=t=>{const sym=SYM[mh][t];
+  sec.querySelector('.ky').textContent='Tháng '+t+'/2027';
+  sec.querySelectorAll('.thang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.t===String(t))));
+  sec.querySelector('.chua').hidden=String(t)!=='5';
+  nap(sec.querySelector('.ohlc .cat'),'advanced-chart',bd(sym,600,true));
+  nap(sec.querySelector('.cpa>div'),'single-quote',bg(sym));
+  nap(sec.querySelector('.cpb>div'),'single-quote',bg(sym));
+  nap(sec.querySelector('.khung'),'advanced-chart',bd(sym,420,false));
+  try{localStorage.setItem(key,String(t))}catch(e){}};
+ let t='3';try{t=localStorage.getItem(key)||'3'}catch(e){}
+ sec.querySelectorAll('.thang button').forEach(b=>b.addEventListener('click',()=>chon(b.dataset.t)));
+ chon(t)});
 </script>
 </body>
 </html>
