@@ -18,23 +18,30 @@ h3{margin:0;font-size:20px;font-weight:800;color:#1B3A7A}
 .khung{border:1px solid #D5DCE6}
 button{font:inherit;cursor:pointer}
 .nut-an{align-self:flex-start;background:none;border:1px solid #D5DCE6;border-radius:8px;padding:6px 12px;font-size:13px;font-weight:600;color:#1B3A7A;min-height:36px}
-.dm{border-top:2px solid #1B3A7A;padding-top:14px;display:flex;flex-direction:column;gap:12px}
-.dm p{margin:0;font-size:13px;line-height:1.5;color:#4B5563}
-.cai{display:flex;gap:10px;flex-wrap:wrap}
-.o{display:flex;flex-direction:column;gap:3px;font-size:12px;font-weight:600;color:#4B5563;flex:1 1 120px;min-width:0}
-.o input,.o select{font:inherit;font-size:16px;font-weight:600;color:#1B2A4A;padding:8px 10px;border:1px solid #C9D2DE;border-radius:8px;background:#fff;width:100%;min-height:42px}
-.the-vt{border:1px solid #D5DCE6;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px}
-.hang{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.kq{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:baseline;background:#F4F6FA;border-radius:8px;padding:8px 10px;font-size:13px}
-.kq span{color:#4B5563;font-weight:600} .kq b{font-size:15px} .kq .vnd{font-size:17px}
-.kq.duong .vnd{color:#2E7D4F} .kq.am .vnd{color:#B3412E}
-.kq i{color:#6B7280;font-size:13px}
-.xoa{align-self:flex-end;background:none;border:none;color:#B3412E;font-size:13px;font-weight:600;padding:6px 4px}
-.them{background:#1B3A7A;color:#fff;border:none;border-radius:10px;padding:10px 16px;font-weight:700;min-height:44px;align-self:flex-start}
-#tong{display:flex;flex-direction:column;gap:6px}
-.trong{font-style:italic}
+.dm{border-top:2px solid #1B3A7A;padding-top:12px;display:flex;flex-direction:column;gap:10px}
+.dm-dau{display:flex;justify-content:space-between;align-items:baseline}
+.ty{font-size:12px;color:#6B7280;font-weight:600}
+.tongket{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #E5E7EB;padding:4px 0 8px;gap:8px;flex-wrap:wrap}
+.tongket span{font-size:14px;color:#4B5563;font-weight:600;margin-right:8px}
+.tongket b{font-size:24px;font-weight:800}
+.tongket .usd{font-size:13px;color:#6B7280;font-weight:600}
+.gia-ht{display:flex;gap:10px}
+.o{display:flex;flex-direction:column;gap:3px;font-size:12px;font-weight:600;color:#4B5563;flex:1 1 0;min-width:0}
+input,select{font:inherit;font-size:16px;font-weight:600;color:#1B2A4A;padding:8px 10px;border:1px solid #C9D2DE;border-radius:8px;background:#fff;width:100%;min-height:42px;min-width:0}
+.ds-dau{font-size:12px;font-weight:700;letter-spacing:1px;color:#6B7280;margin-top:4px}
+.vt{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #EEF0F4}
+.vt .tr{flex:1;min-width:0}.vt .ph{text-align:right}
+.l1{font-size:15px}.l1 .mua{color:#1B6FD1;font-weight:700}.l1 .ban{color:#B3412E;font-weight:700}
+.l2{font-size:13px;color:#6B7280;margin-top:2px}
+.pl{font-size:18px;font-weight:800}
+.duong{color:#2E7D4F}.am{color:#B3412E}
+.xoa{background:none;border:none;color:#9CA3AF;font-size:22px;line-height:1;padding:4px 6px;min-width:36px;min-height:36px}
+.trong{margin:0;font-size:13px;color:#6B7280;font-style:italic}
+.nhap{display:grid;grid-template-columns:1.6fr 1fr .8fr 1.2fr auto;gap:6px;margin-top:4px}
+.nhap button{background:#1B3A7A;color:#fff;border:none;border-radius:8px;padding:0 14px;font-weight:700;min-height:42px}
+@media (max-width:520px){.nhap{grid-template-columns:1fr 1fr}.nhap button{grid-column:span 2}}
 .chan{font-size:12px;line-height:1.5;color:#6B7280}
-@media (max-width:520px){h2{font-size:20px}.w{padding:14px 8px 22px}.ohlc{width:262px;height:14px}.ohlc .cat{zoom:.77}.hang{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){h2{font-size:20px}.w{padding:14px 8px 22px}.ohlc{width:262px;height:14px}.ohlc .cat{zoom:.77}}
 </style>
 </head>
 <body>
@@ -62,57 +69,54 @@ button{font:inherit;cursor:pointer}
 </script></div></div>
 </section>
 <section class="dm" aria-labelledby="dm-td">
-<h3 id="dm-td">Danh mục theo dõi</h3>
-<p>Nhập vị thế đang giữ. "Giá hiện tại" lấy theo số C ở dòng giá phía trên. Robusta: 1 giá = 10 USD/lot. Arabica: 1 cent = 375 USD/lot. Số đã trừ phí. Dữ liệu chỉ lưu trên máy của anh chị.</p>
-<div class="cai">
-<label class="o"><span>Tỷ giá USD/VND</span><input id="ty" inputmode="decimal"></label>
-<label class="o"><span>Phí mỗi lot (USD, cả mua và bán)</span><input id="phi" inputmode="decimal"></label>
+<div class="dm-dau"><h3 id="dm-td">Danh mục theo dõi</h3><span class="ty">1 USD = 26.080 đ</span></div>
+<div class="tongket"><div><span>Lời/lỗ tạm tính</span><b id="tong-vnd">–</b></div><div class="usd" id="tong-usd"></div></div>
+<div class="gia-ht">
+<label class="o"><span>Giá hiện tại Robusta</span><input id="ht-rc" inputmode="decimal" placeholder="số C ở trên"></label>
+<label class="o"><span>Giá hiện tại Arabica</span><input id="ht-kc" inputmode="decimal" placeholder="số C ở trên"></label>
 </div>
-<div id="ds" style="display:flex;flex-direction:column;gap:10px"></div>
-<button type="button" class="them" id="them">+ Thêm vị thế</button>
-<div id="tong"></div>
+<div class="ds-dau">VỊ THẾ</div>
+<div id="ds"></div>
+<form id="them" class="nhap">
+<select id="n-mh" aria-label="Hợp đồng"><option value="rc">Robusta 3/2027</option><option value="kc">Arabica 3/2027</option></select>
+<select id="n-chieu" aria-label="Chiều"><option value="mua">Mua</option><option value="ban">Bán</option></select>
+<input id="n-lot" inputmode="decimal" placeholder="Số lot" aria-label="Số lot" value="1">
+<input id="n-vao" inputmode="decimal" placeholder="Giá vào" aria-label="Giá vào">
+<button type="submit">+ Thêm</button>
+</form>
 </section>
-<div class="chan">Giá tham khảo theo nguồn CMC (giá CFD), có thể lệch vài giá so với giá thanh toán của sàn ICE. O = mở cửa · H = cao nhất · L = thấp nhất · C = giá hiện tại (trong ngày). Lời/lỗ là ước tính, chưa gồm phí qua đêm và chênh lệch tỷ giá thực tế. Thông tin tham khảo, không phải lời khuyên mua bán. Tristan Phan · 0877 223 039</div>
+
+<div class="chan">Giá tham khảo theo nguồn CMC (giá CFD), có thể lệch vài giá so với giá thanh toán của sàn ICE. O = mở cửa · H = cao nhất · L = thấp nhất · C = giá hiện tại (trong ngày). Lời/lỗ tạm tính, chưa trừ phí; tỷ giá cố định 26.080 đ/USD; Robusta 1 giá = 10 USD/lot, Arabica 1 cent = 375 USD/lot. Thông tin tham khảo, không phải lời khuyên mua bán. Tristan Phan · 0877 223 039</div>
 </div>
 <script>
-const HD={rc:{ten:'Robusta 3/2027',dv:'USD/tấn',hs:10,buoc:'1'},kc:{ten:'Arabica 3/2027',dv:'cent/lb',hs:375,buoc:'0.05'}};
-const KEY='giacaphe-danhmuc-v1';
-let st={ty:26080,phi:40,vt:[]};
-try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&Array.isArray(s.vt))st=s;}catch(e){}
+const TY=26080,HD={rc:{ten:'Robusta 3/2027',hs:10,d:0},kc:{ten:'Arabica 3/2027',hs:375,d:2}};
+const KEY='giacaphe-danhmuc-v2';
+let st={ht:{rc:'',kc:''},vt:[]};
+try{const x=JSON.parse(localStorage.getItem(KEY));if(x&&Array.isArray(x.vt))st=x;}catch(e){}
 const luu=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
-const so=(x,d=0)=>isFinite(x)?x.toLocaleString('vi-VN',{minimumFractionDigits:d,maximumFractionDigits:d}):'–';
-const tr=x=>isFinite(x)?(x<0?'−':'')+so(Math.abs(x)/1e6,1)+' tr':'–';
+const so=(x,d=0)=>x.toLocaleString('vi-VN',{minimumFractionDigits:d,maximumFractionDigits:d});
 const num=v=>{if(v===''||v==null)return NaN;let t=String(v).trim().replace(/\s/g,'');if(t.includes(','))t=t.replace(/\./g,'').replace(',','.');else if(/^\d{1,3}(\.\d{3})+$/.test(t))t=t.replace(/\./g,'');return parseFloat(t)};
-function tinh(p,gia){const h=HD[p.mh],n=num(p.lot),vao=num(p.vao),g=num(gia);if(!isFinite(n)||!isFinite(vao)||!isFinite(g))return null;const chieu=p.chieu==='mua'?1:-1;const usd=(g-vao)*chieu*h.hs*n-st.phi*n;return {usd,vnd:usd*st.ty,diem:(g-vao)*chieu}}
-function o(lbl,html){return `<label class="o"><span>${lbl}</span>${html}</label>`}
+const dau=x=>x<0?'−':'+';
 function ve(){
- document.getElementById('ty').value=so(st.ty);document.getElementById('phi').value=st.phi;
- const box=document.getElementById('ds');box.innerHTML='';
- let t1=0,t2=0,c1=0,c2=0;
- st.vt.forEach((p,i)=>{
-  const h=HD[p.mh],a=tinh(p,p.ht),b=tinh(p,p.kv);
-  if(a){t1+=a.vnd;c1++} if(b){t2+=b.vnd;c2++}
-  const kq=(r,ten)=>r?`<div class="kq ${r.usd<0?'am':'duong'}"><span>${ten}</span><b>${r.diem>=0?'+':'−'}${so(Math.abs(r.diem),p.mh==='kc'?2:0)} ${p.mh==='kc'?'cent':'giá'} · ${r.usd<0?'−':''}${so(Math.abs(r.usd))} USD</b><b class="vnd">${tr(r.vnd)} đồng</b></div>`:`<div class="kq"><span>${ten}</span><i>Nhập đủ số để tính</i></div>`;
-  const d=document.createElement('div');d.className='the-vt';
-  d.innerHTML=`<div class="hang">
-   ${o('Hợp đồng',`<select data-k="mh"><option value="rc"${p.mh==='rc'?' selected':''}>Robusta 3/2027</option><option value="kc"${p.mh==='kc'?' selected':''}>Arabica 3/2027</option></select>`)}
-   ${o('Chiều',`<select data-k="chieu"><option value="mua"${p.chieu==='mua'?' selected':''}>Mua</option><option value="ban"${p.chieu==='ban'?' selected':''}>Bán</option></select>`)}
-   ${o('Số lot',`<input data-k="lot" inputmode="decimal" value="${p.lot??''}">`)}
-   ${o('Giá vào',`<input data-k="vao" inputmode="decimal" value="${p.vao??''}" placeholder="${h.dv}">`)}
-   ${o('Giá hiện tại',`<input data-k="ht" inputmode="decimal" value="${p.ht??''}" placeholder="xem C ở trên">`)}
-   ${o('Giá kỳ vọng',`<input data-k="kv" inputmode="decimal" value="${p.kv??''}" placeholder="${h.dv}">`)}
-  </div>${kq(a,'Lời/lỗ theo giá hiện tại')}${kq(b,'Lời/lỗ nếu chạm giá kỳ vọng')}
-  <button type="button" class="xoa">Xóa vị thế</button>`;
-  d.querySelectorAll('[data-k]').forEach(el=>{el.addEventListener('change',()=>{p[el.dataset.k]=el.value;luu();ve()})});
-  d.querySelector('.xoa').addEventListener('click',()=>{st.vt.splice(i,1);luu();ve()});
-  box.appendChild(d);
- });
- const tg=document.getElementById('tong');
- tg.innerHTML=st.vt.length?`<div class="kq ${t1<0?'am':'duong'}"><span>Tổng lời/lỗ theo giá hiện tại</span><b class="vnd">${c1?tr(t1)+' đồng':'–'}</b></div><div class="kq ${t2<0?'am':'duong'}"><span>Tổng nếu chạm giá kỳ vọng</span><b class="vnd">${c2?tr(t2)+' đồng':'–'}</b></div>`:'<p class="trong">Chưa có vị thế. Bấm "Thêm vị thế" để bắt đầu.</p>';
+ ['rc','kc'].forEach(k=>{const el=document.getElementById('ht-'+k);if(document.activeElement!==el)el.value=st.ht[k]||''});
+ const box=document.getElementById('ds');box.innerHTML='';let tong=0,co=false;
+ st.vt.forEach((p,i)=>{const h=HD[p.mh],n=num(p.lot),vao=num(p.vao),g=num(st.ht[p.mh]);
+  const ok=isFinite(n)&&isFinite(vao)&&isFinite(g);const usd=ok?(g-vao)*(p.chieu==='mua'?1:-1)*h.hs*n:NaN;
+  if(ok){tong+=usd;co=true}
+  const r=document.createElement('div');r.className='vt';
+  r.innerHTML=`<div class="tr"><div class="l1"><b>${h.ten}</b>, <span class="${p.chieu}">${p.chieu==='mua'?'mua':'bán'} ${so(n,2)}</span></div><div class="l2">${so(vao,h.d)} → ${isFinite(g)?so(g,h.d):'…'}</div></div>
+  <div class="ph"><div class="pl ${ok?(usd<0?'am':'duong'):''}">${ok?dau(usd)+so(Math.abs(usd*TY)/1e6,1)+' tr':'–'}</div><div class="l2">${ok?dau(usd)+so(Math.abs(usd))+' USD':'nhập giá hiện tại'}</div></div>
+  <button type="button" class="xoa" aria-label="Bỏ vị thế này">×</button>`;
+  r.querySelector('.xoa').addEventListener('click',()=>{st.vt.splice(i,1);luu();ve()});box.appendChild(r)});
+ if(!st.vt.length)box.innerHTML='<p class="trong">Chưa có vị thế. Nhập ở dòng dưới rồi bấm "+ Thêm".</p>';
+ const tv=document.getElementById('tong-vnd'),tu=document.getElementById('tong-usd');
+ tv.textContent=co?dau(tong)+so(Math.abs(tong*TY))+' đ':'–';tv.className=co?(tong<0?'am':'duong'):'';
+ tu.textContent=co?dau(tong)+so(Math.abs(tong))+' USD':'';
 }
-document.getElementById('them').addEventListener('click',()=>{st.vt.push({mh:'rc',chieu:'mua',lot:'1',vao:'',ht:'',kv:''});luu();ve()});
-document.getElementById('ty').addEventListener('change',e=>{const v=num(e.target.value);if(isFinite(v))st.ty=v;luu();ve()});
-document.getElementById('phi').addEventListener('change',e=>{const v=num(e.target.value);st.phi=isFinite(v)?v:0;luu();ve()});
+['rc','kc'].forEach(k=>document.getElementById('ht-'+k).addEventListener('input',e=>{st.ht[k]=e.target.value;luu();ve()}));
+document.getElementById('them').addEventListener('submit',e=>{e.preventDefault();const vao=document.getElementById('n-vao'),lot=document.getElementById('n-lot');
+ if(!isFinite(num(vao.value))||!isFinite(num(lot.value))){vao.focus();return}
+ st.vt.push({mh:document.getElementById('n-mh').value,chieu:document.getElementById('n-chieu').value,lot:lot.value,vao:vao.value});vao.value='';luu();ve()});
 document.querySelectorAll('.nut-an').forEach(b=>{const k=document.getElementById(b.dataset.khung),key='an-'+b.dataset.khung;
  const dat=an=>{k.style.display=an?'none':'';b.textContent=an?'Hiện biểu đồ':'Ẩn biểu đồ';b.setAttribute('aria-expanded',String(!an))};
  let an=false;try{an=localStorage.getItem(key)==='1'}catch(e){} dat(an);
