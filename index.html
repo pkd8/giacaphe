@@ -63,13 +63,13 @@ input,select{font:inherit;font-size:16px;font-weight:600;color:#1B2A4A;padding:8
 <section class="khoi" data-mh="rc">
 <div class="dau"><h2><span>Robusta</span> · <span class="ky">Tháng 3/2027</span></h2><div class="phai"><div class="ohlc" aria-label="Mở, cao, thấp, giá hiện tại"><div class="cat"></div></div><div class="gn" aria-label="Giá hiện tại, thay đổi so với đóng phiên"><div class="cp cpa"><div></div></div><div class="cp cpb"><div></div></div></div></div></div>
 <div class="hang"><div class="thang" role="group" aria-label="Kỳ hạn"><button type="button" data-t="3" aria-pressed="true">Tháng 3</button><button type="button" data-t="5" aria-pressed="false">Tháng 5</button></div><button class="nut-an" type="button" aria-expanded="true" data-khung="kh-rc">Ẩn biểu đồ</button></div>
-<p class="chua" hidden>Nguồn CMC chưa có giá kỳ hạn này. Giá sẽ tự hiện khi CMC bắt đầu báo giá.</p>
+<p class="chua" hidden>Nếu giá hiện 0: nguồn CMC chưa báo giá Robusta tháng 5, giá sẽ tự hiện khi CMC bắt đầu báo giá.</p>
 <div class="khung" id="kh-rc"></div>
 </section>
 <section class="khoi" data-mh="kc">
 <div class="dau"><h2><span>Arabica</span> · <span class="ky">Tháng 3/2027</span></h2><div class="phai"><div class="ohlc" aria-label="Mở, cao, thấp, giá hiện tại"><div class="cat"></div></div><div class="gn" aria-label="Giá hiện tại, thay đổi so với đóng phiên"><div class="cp cpa"><div></div></div><div class="cp cpb"><div></div></div></div></div></div>
 <div class="hang"><div class="thang" role="group" aria-label="Kỳ hạn"><button type="button" data-t="3" aria-pressed="true">Tháng 3</button><button type="button" data-t="5" aria-pressed="false">Tháng 5</button></div><button class="nut-an" type="button" aria-expanded="true" data-khung="kh-kc">Ẩn biểu đồ</button></div>
-<p class="chua" hidden>Nguồn CMC chưa có giá kỳ hạn này. Giá sẽ tự hiện khi CMC bắt đầu báo giá.</p>
+<p class="chua" hidden>Nếu giá hiện 0: nguồn CMC chưa báo giá Robusta tháng 5, giá sẽ tự hiện khi CMC bắt đầu báo giá.</p>
 <div class="khung" id="kh-kc"></div>
 </section>
 <section class="dm" aria-labelledby="dm-td">
@@ -138,7 +138,7 @@ document.querySelectorAll('.khoi').forEach(sec=>{const mh=sec.dataset.mh,key='th
  const chon=t=>{const sym=SYM[mh][t];
   sec.querySelector('.ky').textContent='Tháng '+t+'/2027';
   sec.querySelectorAll('.thang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.t===String(t))));
-  sec.querySelector('.chua').hidden=String(t)!=='5';
+  sec.querySelector('.chua').hidden=!(mh==='rc'&&String(t)==='5');
   nap(sec.querySelector('.ohlc .cat'),'advanced-chart',bd(sym,600,true));
   nap(sec.querySelector('.cpa>div'),'single-quote',bg(sym));
   nap(sec.querySelector('.cpb>div'),'single-quote',bg(sym));
