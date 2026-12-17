@@ -16,8 +16,13 @@ h3{margin:0;font-size:20px;font-weight:800;color:#1B3A7A}
 .phai{display:flex;flex-direction:column;align-items:flex-end;gap:6px;margin-left:auto}
 .ohlc{width:300px;height:16px;overflow:hidden;filter:grayscale(1) contrast(1.2);opacity:.85}
 .ohlc .cat{width:900px;margin:-29px 0 0 -10px;zoom:.88;pointer-events:none}
-.gia{width:150px;height:50px;overflow:hidden;position:relative;border:1px solid #D5DCE6;border-radius:8px;background:#fff}
-.gq{position:absolute;width:380px;right:2px;top:-18px;zoom:1.25;pointer-events:none}
+.gn{display:flex;align-items:center;gap:6px}
+.cp{overflow:hidden;position:relative;pointer-events:none}
+.cp>div{position:absolute;width:380px;right:-8px}
+.cpa{width:118px;height:20px;zoom:1.2}
+.cpa>div{top:-16px}
+.cpb{width:96px;height:18px;zoom:1.05}
+.cpb>div{top:-37px}
 .khung{border:1px solid #D5DCE6}
 button{font:inherit;cursor:pointer}
 .nut-an{align-self:flex-start;background:none;border:1px solid #D5DCE6;border-radius:8px;padding:6px 12px;font-size:13px;font-weight:600;color:#1B3A7A;min-height:36px}
@@ -54,10 +59,13 @@ input,select{font:inherit;font-size:16px;font-weight:600;color:#1B2A4A;padding:8
 <div class="dau"><h2>Robusta · Tháng 3/2027</h2><div class="phai"><div class="ohlc" aria-label="Mở, cao, thấp, giá hiện tại"><div class="cat"><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
 <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
 {"autosize": false, "width": "100%", "height": 600, "symbol": "CMCMARKETS:ROBCOFFEEH2027", "interval": "D", "timezone": "Asia/Ho_Chi_Minh", "theme": "light", "style": "1", "locale": "vi_VN", "backgroundColor": "#FFFFFF", "gridColor": "rgba(230,230,230,0.7)", "hide_top_toolbar": true, "hide_side_toolbar": true, "hide_legend": false, "hide_volume": true, "allow_symbol_change": false, "save_image": false, "withdateranges": false, "calendar": false, "support_host": "https://www.tradingview.com"}
-</script></div></div></div><div class="gia" aria-label="Giá hiện tại"><div class="gq"><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
+</script></div></div></div><div class="gn" aria-label="Giá hiện tại, thay đổi so với đóng phiên"><div class="cp cpa"><div><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
 <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-single-quote.js" async>
 {"symbol": "CMCMARKETS:ROBCOFFEEH2027", "width": 380, "isTransparent": true, "colorTheme": "light", "locale": "vi_VN"}
-</script></div></div></div></div></div>
+</script></div></div></div><div class="cp cpb"><div><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
+<script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-single-quote.js" async>
+{"symbol": "CMCMARKETS:ROBCOFFEEH2027", "width": 380, "isTransparent": true, "colorTheme": "light", "locale": "vi_VN"}
+</script></div></div></div></div></div></div>
 <button class="nut-an" type="button" aria-expanded="true" data-khung="kh-rc">Ẩn biểu đồ</button>
 <div class="khung" id="kh-rc"><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
 <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
@@ -68,10 +76,13 @@ input,select{font:inherit;font-size:16px;font-weight:600;color:#1B2A4A;padding:8
 <div class="dau"><h2>Arabica · Tháng 3/2027</h2><div class="phai"><div class="ohlc" aria-label="Mở, cao, thấp, giá hiện tại"><div class="cat"><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
 <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
 {"autosize": false, "width": "100%", "height": 600, "symbol": "CMCMARKETS:USCOFFEEH2027", "interval": "D", "timezone": "Asia/Ho_Chi_Minh", "theme": "light", "style": "1", "locale": "vi_VN", "backgroundColor": "#FFFFFF", "gridColor": "rgba(230,230,230,0.7)", "hide_top_toolbar": true, "hide_side_toolbar": true, "hide_legend": false, "hide_volume": true, "allow_symbol_change": false, "save_image": false, "withdateranges": false, "calendar": false, "support_host": "https://www.tradingview.com"}
-</script></div></div></div><div class="gia" aria-label="Giá hiện tại"><div class="gq"><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
+</script></div></div></div><div class="gn" aria-label="Giá hiện tại, thay đổi so với đóng phiên"><div class="cp cpa"><div><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
 <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-single-quote.js" async>
 {"symbol": "CMCMARKETS:USCOFFEEH2027", "width": 380, "isTransparent": true, "colorTheme": "light", "locale": "vi_VN"}
-</script></div></div></div></div></div>
+</script></div></div></div><div class="cp cpb"><div><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
+<script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-single-quote.js" async>
+{"symbol": "CMCMARKETS:USCOFFEEH2027", "width": 380, "isTransparent": true, "colorTheme": "light", "locale": "vi_VN"}
+</script></div></div></div></div></div></div>
 <button class="nut-an" type="button" aria-expanded="true" data-khung="kh-kc">Ẩn biểu đồ</button>
 <div class="khung" id="kh-kc"><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
 <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
