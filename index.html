@@ -10,10 +10,11 @@
 body{margin:0;background:#fff;color:#1B2A4A;font-family:Montserrat,sans-serif;overflow-x:hidden}
 .w{max-width:860px;margin:0 auto;padding:18px 14px 26px;display:flex;flex-direction:column;gap:22px}
 .khoi{display:flex;flex-direction:column;gap:6px}
-.dau{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.dau{display:grid;grid-template-columns:1fr auto;grid-template-areas:"t p" "h p";gap:8px 14px;align-items:start}
+.dau h2{grid-area:t}.dau .phai{grid-area:p}.dau .hang{grid-area:h}
 h2{margin:0;font-size:24px;font-weight:800;color:#1B3A7A}
 h3{margin:0;font-size:20px;font-weight:800;color:#1B3A7A}
-.phai{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin-left:auto;border-left:3px solid #1B3A7A;padding-left:12px}
+.phai{display:flex;flex-direction:column;align-items:flex-start;gap:4px;border-left:3px solid #1B3A7A;padding-left:12px}
 .nhan{font-size:10px;font-weight:700;letter-spacing:1.2px;color:#1B3A7A}
 .ohlc{width:208px;height:16px;overflow:hidden;filter:grayscale(1) contrast(1.2);opacity:.85}
 section[data-mh=kc] .ohlc{width:190px}
@@ -34,57 +35,54 @@ section[data-mh=kc] .cpa{width:58px}
 .chua{margin:0;font-size:13px;color:#B3412E;font-weight:600}
 button{font:inherit;cursor:pointer}
 .nut-an{background:none;border:1px solid #D5DCE6;border-radius:8px;padding:6px 12px;font-size:13px;font-weight:600;color:#1B3A7A;min-height:36px}
-.dm{border-top:2px solid #1B3A7A;padding-top:12px;display:flex;flex-direction:column;gap:10px}
+.dm{border-top:2px solid #1B3A7A;padding-top:12px;display:flex;flex-direction:column;gap:8px}
 .dm-dau{display:flex;justify-content:space-between;align-items:baseline}
 .ty{font-size:12px;color:#6B7280;font-weight:600}
-.tongket{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #E5E7EB;padding:4px 0 8px;gap:8px;flex-wrap:wrap}
-.tongket span{font-size:14px;color:#4B5563;font-weight:600;margin-right:8px}
-.tongket b{font-size:24px;font-weight:800}
-.tongket .usd{font-size:13px;color:#6B7280;font-weight:600}
-.gia-ht{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px}
-.o{display:flex;flex-direction:column;gap:3px;font-size:12px;font-weight:600;color:#4B5563;flex:1 1 0;min-width:0}
+.tongket{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#F5F7FA;border-radius:10px;padding:10px 12px}
+.tongket>span{font-size:13px;color:#4B5563;font-weight:700}
+.tk-so{text-align:right;display:flex;flex-direction:column;align-items:flex-end}
+.tk-so b{font-size:22px;font-weight:800;line-height:1.2}
+.tk-so .usd{font-size:12px;color:#6B7280;font-weight:600}
 input,select{font:inherit;font-size:16px;font-weight:600;color:#1B2A4A;padding:8px 10px;border:1px solid #C9D2DE;border-radius:8px;background:#fff;width:100%;min-height:42px;min-width:0}
-.ds-dau{font-size:12px;font-weight:700;letter-spacing:1px;color:#6B7280;margin-top:4px}
-.vt{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #EEF0F4}
-.vt .tr{flex:1;min-width:0}.vt .ph{text-align:right}
-.l1{font-size:15px}.l1 .mua{color:#1B6FD1;font-weight:700}.l1 .ban{color:#B3412E;font-weight:700}
-.l2{font-size:13px;color:#6B7280;margin-top:2px}
-.pl{font-size:18px;font-weight:800}
+.ds-dau{display:grid;grid-template-columns:1fr 96px 88px 28px;gap:8px;font-size:10px;font-weight:700;letter-spacing:1px;color:#6B7280;margin-top:4px;padding-bottom:4px;border-bottom:1px solid #E5E7EB}
+.ds-dau span:nth-child(2){text-align:center}.ds-dau span:nth-child(3){text-align:right}
+.vt{display:grid;grid-template-columns:1fr 96px 88px 28px;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid #EEF0F4}
+.vt .tr{min-width:0}
+.vt .o-ht{min-height:38px;padding:6px 8px;font-size:15px;text-align:right}
+.vt .ph{text-align:right}
+.l1{font-size:14px;line-height:1.3}.l1 b{font-weight:700}.l1 .mua{color:#1B6FD1;font-weight:700}.l1 .ban{color:#B3412E;font-weight:700}
+.l2{font-size:12px;color:#6B7280;margin-top:2px}
+.pl{font-size:16px;font-weight:800}
 .duong{color:#2E7D4F}.am{color:#B3412E}
-.xoa{background:none;border:none;color:#9CA3AF;font-size:22px;line-height:1;padding:4px 6px;min-width:36px;min-height:36px}
-.trong{margin:0;font-size:13px;color:#6B7280;font-style:italic}
-.nhap{display:grid;grid-template-columns:1.6fr 1fr .8fr 1.2fr auto;gap:6px;margin-top:4px}
+.xoa{background:none;border:none;color:#9CA3AF;font-size:20px;line-height:1;padding:0;min-width:28px;min-height:36px}
+.trong{margin:4px 0;font-size:13px;color:#6B7280;font-style:italic}
+.nhap{display:grid;grid-template-columns:1.6fr 1fr .8fr 1.2fr auto;gap:6px;margin-top:6px}
 .nhap button{background:#1B3A7A;color:#fff;border:none;border-radius:8px;padding:0 14px;font-weight:700;min-height:42px}
-@media (max-width:520px){.nhap{grid-template-columns:1fr 1fr}.nhap button{grid-column:span 2}}
+@media (max-width:520px){.nhap{grid-template-columns:1fr 1fr}.nhap button{grid-column:span 2}.ds-dau,.vt{grid-template-columns:1fr 84px 76px 22px;gap:6px}.vt .o-ht{font-size:14px;padding:6px}.l1{font-size:13px}.pl{font-size:15px}.tk-so b{font-size:20px}.xoa{min-width:22px}}
+.ds-dau[hidden],.chua[hidden]{display:none}
 
 .chan{font-size:12px;line-height:1.5;color:#6B7280}
-@media (max-width:520px){h2{font-size:20px}.w{padding:14px 12px 22px;gap:18px}.dau{flex-direction:column;gap:8px}.phai{margin-left:0}.khung{height:320px}.hang{gap:6px}.thang button,.nut-an{padding:6px 10px}.chan{font-size:11px}}
+@media (max-width:520px){h2{font-size:20px}.w{padding:14px 12px 22px;gap:18px}.dau{grid-template-columns:1fr;grid-template-areas:"t" "p" "h";gap:8px}.khung{height:320px}.hang{gap:6px}.thang button,.nut-an{padding:6px 10px}.chan{font-size:11px}}
 </style>
 </head>
 <body>
 <div class="w">
 <section class="khoi" data-mh="rc">
-<div class="dau"><h2><span>Robusta</span> · <span class="ky">Tháng 3/2027</span></h2><div class="phai"><div class="nhan">GIÁ HIỆN TẠI · CMC</div><div class="gn" aria-label="Giá hiện tại, thay đổi so với đóng phiên"><div class="cp cpa"><div></div></div><div class="cp cpb"><div></div></div></div><div class="ohlc" aria-label="Mở, cao, thấp, giá hiện tại"><div class="cat"></div></div></div></div>
-<div class="hang"><div class="thang" role="group" aria-label="Kỳ hạn"><button type="button" data-t="3" aria-pressed="true">Tháng 3</button><button type="button" data-t="5" aria-pressed="false">Tháng 5</button></div><button class="nut-an" type="button" aria-expanded="true" data-khung="kh-rc">Ẩn biểu đồ</button></div>
+<div class="dau"><h2><span>Robusta</span> · <span class="ky">Tháng 3/2027</span></h2><div class="phai"><div class="nhan">GIÁ HIỆN TẠI · CMC</div><div class="gn" aria-label="Giá hiện tại, thay đổi so với đóng phiên"><div class="cp cpa"><div></div></div><div class="cp cpb"><div></div></div></div><div class="ohlc" aria-label="Mở, cao, thấp, giá hiện tại"><div class="cat"></div></div></div>
+<div class="hang"><div class="thang" role="group" aria-label="Kỳ hạn"><button type="button" data-t="3" aria-pressed="true">Tháng 3</button><button type="button" data-t="5" aria-pressed="false">Tháng 5</button></div><button class="nut-an" type="button" aria-expanded="true" data-khung="kh-rc">Ẩn biểu đồ</button></div></div>
 <p class="chua" hidden>Nếu giá hiện 0: nguồn CMC chưa báo giá Robusta tháng 5, giá sẽ tự hiện khi CMC bắt đầu báo giá.</p>
 <div class="khung" id="kh-rc"></div>
 </section>
 <section class="khoi" data-mh="kc">
-<div class="dau"><h2><span>Arabica</span> · <span class="ky">Tháng 3/2027</span></h2><div class="phai"><div class="nhan">GIÁ HIỆN TẠI · CMC</div><div class="gn" aria-label="Giá hiện tại, thay đổi so với đóng phiên"><div class="cp cpa"><div></div></div><div class="cp cpb"><div></div></div></div><div class="ohlc" aria-label="Mở, cao, thấp, giá hiện tại"><div class="cat"></div></div></div></div>
-<div class="hang"><div class="thang" role="group" aria-label="Kỳ hạn"><button type="button" data-t="3" aria-pressed="true">Tháng 3</button><button type="button" data-t="5" aria-pressed="false">Tháng 5</button></div><button class="nut-an" type="button" aria-expanded="true" data-khung="kh-kc">Ẩn biểu đồ</button></div>
+<div class="dau"><h2><span>Arabica</span> · <span class="ky">Tháng 3/2027</span></h2><div class="phai"><div class="nhan">GIÁ HIỆN TẠI · CMC</div><div class="gn" aria-label="Giá hiện tại, thay đổi so với đóng phiên"><div class="cp cpa"><div></div></div><div class="cp cpb"><div></div></div></div><div class="ohlc" aria-label="Mở, cao, thấp, giá hiện tại"><div class="cat"></div></div></div>
+<div class="hang"><div class="thang" role="group" aria-label="Kỳ hạn"><button type="button" data-t="3" aria-pressed="true">Tháng 3</button><button type="button" data-t="5" aria-pressed="false">Tháng 5</button></div><button class="nut-an" type="button" aria-expanded="true" data-khung="kh-kc">Ẩn biểu đồ</button></div></div>
 <p class="chua" hidden>Nếu giá hiện 0: nguồn CMC chưa báo giá Robusta tháng 5, giá sẽ tự hiện khi CMC bắt đầu báo giá.</p>
 <div class="khung" id="kh-kc"></div>
 </section>
 <section class="dm" aria-labelledby="dm-td">
 <div class="dm-dau"><h3 id="dm-td">Danh mục theo dõi</h3><span class="ty">1 USD = 26.080 đ</span></div>
-<div class="tongket"><div><span>Lời/lỗ tạm tính</span><b id="tong-vnd">–</b></div><div class="usd" id="tong-usd"></div></div>
-<div class="gia-ht">
-<label class="o"><span>Giá hiện tại Robusta 3</span><input id="ht-rc" inputmode="decimal" placeholder="giá ở trên"></label>
-<label class="o"><span>Giá hiện tại Robusta 5</span><input id="ht-rc5" inputmode="decimal" placeholder="giá ở trên"></label>
-<label class="o"><span>Giá hiện tại Arabica 3</span><input id="ht-kc" inputmode="decimal" placeholder="giá ở trên"></label>
-<label class="o"><span>Giá hiện tại Arabica 5</span><input id="ht-kc5" inputmode="decimal" placeholder="giá ở trên"></label>
-</div>
-<div class="ds-dau">VỊ THẾ</div>
+<div class="tongket"><span>Lời/lỗ tạm tính</span><div class="tk-so"><b id="tong-vnd">–</b><span class="usd" id="tong-usd"></span></div></div>
+<div class="ds-dau"><span>VỊ THẾ</span><span>GIÁ HIỆN TẠI</span><span>LỜI/LỖ</span></div>
 <div id="ds"></div>
 <form id="them" class="nhap">
 <select id="n-mh" aria-label="Hợp đồng"><option value="rc">Robusta 3/2027</option><option value="rc5">Robusta 5/2027</option><option value="kc">Arabica 3/2027</option><option value="kc5">Arabica 5/2027</option></select>
@@ -102,28 +100,34 @@ const TY=26080,HD={rc:{ten:'Robusta 3/2027',hs:10,d:0},rc5:{ten:'Robusta 5/2027'
 const MK=['rc','rc5','kc','kc5'];
 const KEY='giacaphe-danhmuc-v2';
 let st={ht:{rc:'',rc5:'',kc:'',kc5:''},vt:[]};
-try{const x=JSON.parse(localStorage.getItem(KEY));if(x&&Array.isArray(x.vt)){st=x;st.ht=Object.assign({rc:'',rc5:'',kc:'',kc5:''},x.ht||{})}}catch(e){}
+try{const x=JSON.parse(localStorage.getItem(KEY));if(x&&Array.isArray(x.vt)){st=x;st.ht=Object.assign({rc:'',rc5:'',kc:'',kc5:''},x.ht||{});for(const k in st.ht)st.ht[k]=String(st.ht[k]).replace(/[^0-9.,]/g,'')}}catch(e){}
 const luu=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const so=(x,d=0)=>x.toLocaleString('vi-VN',{minimumFractionDigits:d,maximumFractionDigits:d});
 const num=v=>{if(v===''||v==null)return NaN;let t=String(v).trim().replace(/\s/g,'');if(t.includes(','))t=t.replace(/\./g,'').replace(',','.');else if(/^\d{1,3}(\.\d{3})+$/.test(t))t=t.replace(/\./g,'');return parseFloat(t)};
 const dau=x=>x<0?'−':'+';
-function ve(){
- MK.forEach(k=>{const el=document.getElementById('ht-'+k);if(document.activeElement!==el)el.value=st.ht[k]||''});
- const box=document.getElementById('ds');box.innerHTML='';let tong=0,co=false;
- st.vt.forEach((p,i)=>{const h=HD[p.mh],n=num(p.lot),vao=num(p.vao),g=num(st.ht[p.mh]);
-  const ok=isFinite(n)&&isFinite(vao)&&isFinite(g);const usd=ok?(g-vao)*(p.chieu==='mua'?1:-1)*h.hs*n:NaN;
-  if(ok){tong+=usd;co=true}
-  const r=document.createElement('div');r.className='vt';
-  r.innerHTML=`<div class="tr"><div class="l1"><b>${h.ten}</b>, <span class="${p.chieu}">${p.chieu==='mua'?'mua':'bán'} ${so(n,2)}</span></div><div class="l2">${so(vao,h.d)} → ${isFinite(g)?so(g,h.d):'…'}</div></div>
-  <div class="ph"><div class="pl ${ok?(usd<0?'am':'duong'):''}">${ok?dau(usd)+so(Math.abs(usd*TY)/1e6,1)+' tr':'–'}</div><div class="l2">${ok?dau(usd)+so(Math.abs(usd))+' USD':'nhập giá hiện tại'}</div></div>
-  <button type="button" class="xoa" aria-label="Bỏ vị thế này">×</button>`;
-  r.querySelector('.xoa').addEventListener('click',()=>{st.vt.splice(i,1);luu();ve()});box.appendChild(r)});
- if(!st.vt.length)box.innerHTML='<p class="trong">Chưa có vị thế. Nhập ở dòng dưới rồi bấm "+ Thêm".</p>';
+const sach=v=>String(v).replace(/[^0-9.,]/g,'');
+const tinh=p=>{const h=HD[p.mh],n=num(p.lot),vao=num(p.vao),g=num(st.ht[p.mh]);const ok=isFinite(n)&&isFinite(vao)&&isFinite(g);return ok?(g-vao)*(p.chieu==='mua'?1:-1)*h.hs*n:NaN};
+function capNhat(){let tong=0,co=false;
+ document.querySelectorAll('#ds .vt').forEach(r=>{const p=st.vt[+r.dataset.i],usd=tinh(p),ok=isFinite(usd);if(ok){tong+=usd;co=true}
+  const inp=r.querySelector('.o-ht');if(document.activeElement!==inp)inp.value=st.ht[p.mh]||'';
+  const pl=r.querySelector('.pl');pl.textContent=ok?dau(usd)+so(Math.abs(usd*TY)/1e6,1)+' tr':'–';pl.className='pl '+(ok?(usd<0?'am':'duong'):'');
+  r.querySelector('.ph .l2').textContent=ok?dau(usd)+so(Math.abs(usd))+' USD':'nhập giá'});
  const tv=document.getElementById('tong-vnd'),tu=document.getElementById('tong-usd');
  tv.textContent=co?dau(tong)+so(Math.abs(tong*TY))+' đ':'–';tv.className=co?(tong<0?'am':'duong'):'';
- tu.textContent=co?dau(tong)+so(Math.abs(tong))+' USD':'';
-}
-MK.forEach(k=>document.getElementById('ht-'+k).addEventListener('input',e=>{st.ht[k]=e.target.value;luu();ve()}));
+ tu.textContent=co?dau(tong)+so(Math.abs(tong))+' USD':''}
+function ve(){const box=document.getElementById('ds');box.innerHTML='';
+ st.vt.forEach((p,i)=>{const h=HD[p.mh],n=num(p.lot),vao=num(p.vao);
+  const r=document.createElement('div');r.className='vt';r.dataset.i=i;
+  r.innerHTML=`<div class="tr"><div class="l1"><b>${h.ten}</b><br><span class="${p.chieu}">${p.chieu==='mua'?'Mua':'Bán'} ${so(n,2)}</span></div><div class="l2">vào ${so(vao,h.d)}</div></div>
+  <input class="o-ht" inputmode="decimal" placeholder="giá" aria-label="Giá hiện tại ${h.ten}">
+  <div class="ph"><div class="pl">–</div><div class="l2"></div></div>
+  <button type="button" class="xoa" aria-label="Bỏ vị thế này">×</button>`;
+  const inp=r.querySelector('.o-ht');inp.addEventListener('input',()=>{const v=sach(inp.value);if(v!==inp.value)inp.value=v;st.ht[p.mh]=v;luu();capNhat()});
+  r.querySelector('.xoa').addEventListener('click',()=>{st.vt.splice(i,1);luu();ve()});box.appendChild(r)});
+ document.querySelector('.ds-dau').hidden=!st.vt.length;
+ if(!st.vt.length)box.innerHTML='<p class="trong">Chưa có vị thế. Nhập ở dòng dưới rồi bấm "+ Thêm".</p>';
+ capNhat()}
+['n-lot','n-vao'].forEach(id=>{const el=document.getElementById(id);el.addEventListener('input',()=>{const v=sach(el.value);if(v!==el.value)el.value=v})});
 document.getElementById('them').addEventListener('submit',e=>{e.preventDefault();const vao=document.getElementById('n-vao'),lot=document.getElementById('n-lot');
  if(!isFinite(num(vao.value))||!isFinite(num(lot.value))){vao.focus();return}
  st.vt.push({mh:document.getElementById('n-mh').value,chieu:document.getElementById('n-chieu').value,lot:lot.value,vao:vao.value});vao.value='';luu();ve()});
