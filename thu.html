@@ -1,0 +1,13 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Thử khung giá</title>
+<style>body{margin:0;padding:10px;font:12px sans-serif}.k{position:relative;width:380px;border:1px solid red;margin-bottom:14px;background:repeating-linear-gradient(#fff 0 9px,#f0c0c0 9px 10px)}.n{font-weight:700;margin:4px 0}</style></head><body>
+<div class="n">1. Khung giá (380px, vạch đỏ mỗi 10px)</div>
+<div class="k" id="a"></div>
+<div class="n">2. Biểu đồ (phần trên cùng)</div>
+<div class="k" id="b" style="height:120px;overflow:hidden"></div>
+<div class="n" id="ua"></div>
+<script>
+document.getElementById('ua').textContent='Màn hình '+innerWidth+'px, cảm ứng: '+matchMedia('(pointer:coarse)').matches;
+function nap(el,file,cfg){el.innerHTML='<div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>';const s=document.createElement('script');s.async=true;s.src='https://s3.tradingview.com/external-embedding/embed-widget-'+file+'.js';s.text=JSON.stringify(cfg);el.firstChild.appendChild(s)}
+nap(document.getElementById('a'),'single-quote',{symbol:'CMCMARKETS:ROBCOFFEEH2027',width:380,isTransparent:true,colorTheme:'light',locale:'vi_VN'});
+nap(document.getElementById('b'),'advanced-chart',{autosize:false,width:380,height:300,symbol:'CMCMARKETS:ROBCOFFEEH2027',interval:'D',style:'1',locale:'vi_VN',hide_top_toolbar:true,hide_side_toolbar:true,hide_legend:false,hide_volume:true});
+</script></body></html>
