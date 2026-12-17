@@ -13,16 +13,18 @@ body{margin:0;background:#fff;color:#1B2A4A;font-family:Montserrat,sans-serif;ov
 .dau{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
 h2{margin:0;font-size:24px;font-weight:800;color:#1B3A7A}
 h3{margin:0;font-size:20px;font-weight:800;color:#1B3A7A}
-.phai{display:flex;flex-direction:column;align-items:flex-end;gap:6px;margin-left:auto}
+.phai{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin-left:auto;border-left:3px solid #1B3A7A;padding-left:12px}
+.nhan{font-size:10px;font-weight:700;letter-spacing:1.2px;color:#1B3A7A}
 .ohlc{width:300px;height:16px;overflow:hidden;filter:grayscale(1) contrast(1.2);opacity:.85}
 .ohlc .cat{width:900px;margin:-29px 0 0 -10px;zoom:.88;pointer-events:none}
-.gn{display:flex;align-items:center;gap:6px}
+.gn{display:flex;align-items:center;gap:10px}
 .cp{overflow:hidden;position:relative;pointer-events:none}
-.cp>div{position:absolute;width:380px;right:-8px}
-.cpa{width:118px;height:20px;zoom:1.2}
-.cpa>div{top:-16px}
-.cpb{width:96px;height:18px;zoom:1.05}
-.cpb>div{top:-37px}
+.cp>div{position:absolute;width:380px}
+.cpa{width:64px;height:18px;zoom:1.2}
+.cpa>div{top:-16px;right:-40px}
+section[data-mh=kc] .cpa{width:58px}
+.cpb{width:100px;height:17px;zoom:1.38}
+.cpb>div{top:-38px;right:-8px}
 .khung{border:1px solid #D5DCE6;height:420px}
 .hang{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .thang{display:flex;border:1px solid #D5DCE6;border-radius:8px;overflow:hidden}
@@ -61,13 +63,13 @@ input,select{font:inherit;font-size:16px;font-weight:600;color:#1B2A4A;padding:8
 <body>
 <div class="w">
 <section class="khoi" data-mh="rc">
-<div class="dau"><h2><span>Robusta</span> · <span class="ky">Tháng 3/2027</span></h2><div class="phai"><div class="ohlc" aria-label="Mở, cao, thấp, giá hiện tại"><div class="cat"></div></div><div class="gn" aria-label="Giá hiện tại, thay đổi so với đóng phiên"><div class="cp cpa"><div></div></div><div class="cp cpb"><div></div></div></div></div></div>
+<div class="dau"><h2><span>Robusta</span> · <span class="ky">Tháng 3/2027</span></h2><div class="phai"><div class="nhan">GIÁ HIỆN TẠI · CMC</div><div class="gn" aria-label="Giá hiện tại, thay đổi so với đóng phiên"><div class="cp cpa"><div></div></div><div class="cp cpb"><div></div></div></div><div class="ohlc" aria-label="Mở, cao, thấp, giá hiện tại"><div class="cat"></div></div></div></div>
 <div class="hang"><div class="thang" role="group" aria-label="Kỳ hạn"><button type="button" data-t="3" aria-pressed="true">Tháng 3</button><button type="button" data-t="5" aria-pressed="false">Tháng 5</button></div><button class="nut-an" type="button" aria-expanded="true" data-khung="kh-rc">Ẩn biểu đồ</button></div>
 <p class="chua" hidden>Nếu giá hiện 0: nguồn CMC chưa báo giá Robusta tháng 5, giá sẽ tự hiện khi CMC bắt đầu báo giá.</p>
 <div class="khung" id="kh-rc"></div>
 </section>
 <section class="khoi" data-mh="kc">
-<div class="dau"><h2><span>Arabica</span> · <span class="ky">Tháng 3/2027</span></h2><div class="phai"><div class="ohlc" aria-label="Mở, cao, thấp, giá hiện tại"><div class="cat"></div></div><div class="gn" aria-label="Giá hiện tại, thay đổi so với đóng phiên"><div class="cp cpa"><div></div></div><div class="cp cpb"><div></div></div></div></div></div>
+<div class="dau"><h2><span>Arabica</span> · <span class="ky">Tháng 3/2027</span></h2><div class="phai"><div class="nhan">GIÁ HIỆN TẠI · CMC</div><div class="gn" aria-label="Giá hiện tại, thay đổi so với đóng phiên"><div class="cp cpa"><div></div></div><div class="cp cpb"><div></div></div></div><div class="ohlc" aria-label="Mở, cao, thấp, giá hiện tại"><div class="cat"></div></div></div></div>
 <div class="hang"><div class="thang" role="group" aria-label="Kỳ hạn"><button type="button" data-t="3" aria-pressed="true">Tháng 3</button><button type="button" data-t="5" aria-pressed="false">Tháng 5</button></div><button class="nut-an" type="button" aria-expanded="true" data-khung="kh-kc">Ẩn biểu đồ</button></div>
 <p class="chua" hidden>Nếu giá hiện 0: nguồn CMC chưa báo giá Robusta tháng 5, giá sẽ tự hiện khi CMC bắt đầu báo giá.</p>
 <div class="khung" id="kh-kc"></div>
